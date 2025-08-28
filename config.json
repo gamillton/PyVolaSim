@@ -1,0 +1,54 @@
+{
+    "general": {
+        "data_output_dir": "data",
+        "log_output_dir": "logs",
+        "plots_output_dir": "plots",
+        "etf_listing_output_header": ["symbol", "name", "ipoDate", "delistingDate"],
+        "active_etf_list_filename": "step1_nyse_arca_active_etfs_list.csv",
+        "inactive_etf_list_filename": "step1_nyse_arca_inactive_etfs_list.csv",
+        "active_etf_prices_filename": "step2_nyse_arca_active_dataframe.csv",
+        "inactive_etf_prices_filename": "step2_nyse_arca_inactive_dataframe.csv",
+        "combined_volatility_ranking_filename": "step3_nyse_arca_combined_volatility_ranking.csv",
+        "active_volatility_ranking_filename": "step3_nyse_arca_active_volatility_ranking.csv",
+        "inactive_volatility_ranking_filename": "step3_nyse_arca_inactive_volatility_ranking.csv",
+        "simulation_data_filename": "step4_simulation_data.csv",
+        "dca_results_filename": "step5_dca_results.csv",
+        "ema_results_filename": "step5_ema_results.csv",
+        "performance_summary_filename": "step5_performance_summary.csv"
+    },
+    "simulation": {
+        "selection_method": "volatility_bands",
+        "selection_volatility_bands": {
+            "high": 3,
+            "medium": 4,
+            "low": 3
+        },
+        "start_date": "2000-01-01",
+        "end_date": "2025-12-31",
+        "initial_investment": 0.0,
+        "monthly_investment_amount": 100.0,
+        "ema_windows": [50, 100, 200]
+    },
+    "analysis": {
+        "forensic_analysis_enabled": true,
+        "forensic_analysis_etfs": ["GSC", "BIL"],
+        "forensic_analysis_ema_to_show": 50,
+        "forensic_analysis_zoom_start": "2020-02-01",
+        "forensic_analysis_zoom_end": "2020-12-31"
+    },
+    "data_fetching": {
+        "fetch_listing": false,
+        "process_active_etfs": false,
+        "process_inactive_etfs": false,
+        "limit_etf_symbols": null
+    },
+    "volatility_calculation": {
+        "calculate": false,
+        "exclusion_criteria": [
+            "nan_volatility",
+            "zero_volatility",
+            "too_few_returns"
+        ],
+        "min_returns_threshold": 252
+    }
+}
