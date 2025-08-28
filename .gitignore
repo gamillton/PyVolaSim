@@ -1,0 +1,32 @@
+# Ignoriere virtuelle Umgebungen
+venv/
+.venv/
+env/
+
+# Ignoriere Node.js Abhängigkeiten
+node_modules/
+
+# Lock-Dateien von JavaScript-Managern
+package-lock.json
+yarn.lock
+
+# Ignoriere kompilierte Python-Dateien
+*.pyc
+__pycache__/
+
+# Ignoriere Test-Cache
+.pytest_cache/
+
+# Ignoriere die Log-Dateien
+logs/
+
+# Ignoriere API-Schlüssel-Datei - SEHR WICHTIG!
+.env
+
+# Ignoriere IDE-spezifische Dateien
+.idea/
+.vscode/
+*.swp
+
+# Ignoriere macOS spezifische Dateien
+.DS_Store
